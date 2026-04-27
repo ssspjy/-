@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --background: 39 75% 94%;
+  --foreground: 28 46% 17%;
+  --card: 42 82% 96%;
+  --card-foreground: 28 46% 17%;
+  --muted: 37 50% 86%;
+  --muted-foreground: 30 26% 39%;
+  --accent: 23 91% 88%;
+  --accent-foreground: 25 55% 23%;
+  --primary: 33 82% 42%;
+  --primary-foreground: 43 86% 96%;
+  --border: 33 48% 75%;
+  --input: 33 48% 75%;
+  --ring: 32 86% 52%;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: 28 26% 10%;
+  --foreground: 39 72% 90%;
+  --card: 31 24% 15%;
+  --card-foreground: 39 72% 90%;
+  --muted: 28 20% 20%;
+  --muted-foreground: 37 28% 70%;
+  --accent: 11 44% 28%;
+  --accent-foreground: 39 72% 90%;
+  --primary: 32 86% 58%;
+  --primary-foreground: 30 30% 10%;
+  --border: 31 28% 32%;
+  --input: 31 28% 32%;
+  --ring: 35 86% 62%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 18% 10%, rgba(240, 183, 95, .22), transparent 24rem),
+    linear-gradient(135deg, hsl(var(--background)), hsl(35 75% 89%));
+  color: hsl(var(--foreground));
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.dark body {
+  background:
+    radial-gradient(circle at 16% 12%, rgba(189, 111, 54, .18), transparent 24rem),
+    linear-gradient(135deg, hsl(var(--background)), hsl(24 28% 12%));
+}
+
+.paper-grid {
+  background-image:
+    linear-gradient(rgba(153, 99, 28, .08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(153, 99, 28, .08) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.dark .paper-grid {
+  background-image:
+    linear-gradient(rgba(245, 202, 133, .07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 202, 133, .07) 1px, transparent 1px);
+}
+
+.tape {
+  background:
+    linear-gradient(135deg, rgba(255, 233, 164, .82), rgba(232, 153, 95, .56)),
+    repeating-linear-gradient(90deg, transparent 0 9px, rgba(120, 72, 21, .08) 9px 10px);
+}
+
+.washi {
+  background:
+    repeating-linear-gradient(-45deg, rgba(196, 85, 66, .22) 0 7px, rgba(247, 205, 126, .42) 7px 14px),
+    rgba(255, 240, 194, .72);
+}
+
+.clip-shape {
+  border: 3px solid rgba(120, 72, 21, .45);
+  border-left-color: transparent;
+}
